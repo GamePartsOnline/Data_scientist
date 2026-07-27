@@ -22,4 +22,4 @@ Ruby (version 3.0 or later recommended)
 Internet access if scripts handle external data fetching
 
 Usage
-Run each script from the command line using:
+Run each script from the command line using:# Data_scientist
